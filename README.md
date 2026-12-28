@@ -1,15 +1,22 @@
 <div align="center">
   <img src="assets/name.png" alt="Hi, I'm Ruka (˶˃ ᵕ ˂˶) .ᐟ.ᐟ" width="500">
 </div>
-<font color="#BBDCE5" size="5"><b>About Me</b></font>
-<ul>
-  <li><font color="#CFAB8D">Computer Science graduate</font></li>
-  <li><font color="#BBDCE5">Software & Platform engineer</font></li>
-  <li><font color="#D9C4B0">Bass guitar player in rock bands</font></li>
-  <li><font color="#D9C4B0">Learning electric guitar...⸜(｡˃ ᵕ ˂ )⸝♡</font></li>
-</ul>
 
-<font color="#CFAB8D" size="5"><b>Languages & Tools</b></font>
+### About Me
+
+- Backend engineer
+- Bassist in rock bands, now learning electric guitar ⸜(｡˃ ᵕ ˂ )⸝♡
+
+### Certifications
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cs,go,python,bash,linux,dotnet,spring,docker,firebase,git,azure,k8s,jenkins&perline=7" />
+  <a href="https://www.credly.com/badges/7abf1659-6f0a-4fd9-a9d0-24dde49aa503">
+    <img src="assets/aws-developer-associate.png" alt="AWS Certified Developer - Associate" title="AWS Certified Developer - Associate" width="130" />
+  </a>
+</p>
+
+### Languages & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,go,java,spring,cs,dotnet,bash,aws,dynamodb,docker,kubernetes,gitlab,jenkins,git,linux&perline=8" alt="Python, FastAPI, Go, Java, Spring, C#, .NET, Bash, AWS, DynamoDB, Docker, Kubernetes, GitLab, Jenkins, Git, Linux" />
 </p>
