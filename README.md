@@ -10,7 +10,7 @@
 ### Certifications
 
 <p align="center">
-  <a href="https://www.credly.com/badges/7abf1659-6f0a-4fd9-a9d0-24dde49aa503">
+  <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-developer-associate">
     <img src="assets/aws-developer-associate.png" alt="AWS Certified Developer - Associate" title="AWS Certified Developer - Associate" width="130" />
   </a>
 </p>
