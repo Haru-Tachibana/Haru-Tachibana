@@ -5,7 +5,7 @@
 ### About Me
 
 - Backend engineer
-- Bassist in rock bands, now learning electric guitar ⸜(｡˃ ᵕ ˂ )⸝♡
+- Bass player
 
 ### Certifications
 
